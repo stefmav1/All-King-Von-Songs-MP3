@@ -1,6 +1,4 @@
 # All-King-Von-Songs-MP3
-ALMOST every song but still lots of them as MP3's with high resolution album covers and lyric files.
-
 
 Tools used:
 
