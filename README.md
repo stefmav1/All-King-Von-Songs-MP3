@@ -8,4 +8,4 @@ https://cybrox.pro/  - Really good, paste your spotify playlist link and you got
 https://www.mp3tag.de/en/ - Used to change metadata (Higher resolution album covers and artist names).
 
 
-If a song is missing, let me know.
+Some songs are excluded cuz in my opinion i think they are not that great, but almost all of them are in cuz they good
